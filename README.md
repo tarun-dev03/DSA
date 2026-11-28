@@ -32,6 +32,7 @@
 | [0148-sort-list](https://github.com/tarun-dev03/DSA/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/tarun-dev03/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/tarun-dev03/DSA/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/tarun-dev03/DSA/tree/master/0455-assign-cookies) |
 ## Math
 |  |
 | ------- |
@@ -74,6 +75,7 @@
 | [0216-combination-sum-iii](https://github.com/tarun-dev03/DSA/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/tarun-dev03/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/tarun-dev03/DSA/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/tarun-dev03/DSA/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/tarun-dev03/DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/tarun-dev03/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/tarun-dev03/DSA/tree/master/0503-next-greater-element-ii) |
@@ -108,6 +110,7 @@
 | [0202-happy-number](https://github.com/tarun-dev03/DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/tarun-dev03/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/tarun-dev03/DSA/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/tarun-dev03/DSA/tree/master/0455-assign-cookies) |
 ## String Matching
 |  |
 | ------- |
@@ -374,4 +377,12 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/tarun-dev03/DSA/tree/master/0901-online-stock-span) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/tarun-dev03/DSA/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/tarun-dev03/DSA/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
