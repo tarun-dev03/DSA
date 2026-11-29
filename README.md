@@ -66,6 +66,7 @@
 | [0039-combination-sum](https://github.com/tarun-dev03/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/tarun-dev03/DSA/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/tarun-dev03/DSA/tree/master/0051-n-queens) |
+| [0055-jump-game](https://github.com/tarun-dev03/DSA/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/tarun-dev03/DSA/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/tarun-dev03/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tarun-dev03/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -206,6 +207,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/tarun-dev03/DSA/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/tarun-dev03/DSA/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/tarun-dev03/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0509-fibonacci-number](https://github.com/tarun-dev03/DSA/tree/master/0509-fibonacci-number) |
 | [0907-sum-of-subarray-minimums](https://github.com/tarun-dev03/DSA/tree/master/0907-sum-of-subarray-minimums) |
@@ -381,6 +383,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/tarun-dev03/DSA/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/tarun-dev03/DSA/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/tarun-dev03/DSA/tree/master/0860-lemonade-change) |
 ## Quicksort
