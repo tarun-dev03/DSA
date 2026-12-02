@@ -61,6 +61,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tarun-dev03/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tarun-dev03/DSA/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/tarun-dev03/DSA/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/tarun-dev03/DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/tarun-dev03/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/tarun-dev03/DSA/tree/master/0039-combination-sum) |
@@ -104,6 +105,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tarun-dev03/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tarun-dev03/DSA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tarun-dev03/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0031-next-permutation](https://github.com/tarun-dev03/DSA/tree/master/0031-next-permutation) |
 | [0125-valid-palindrome](https://github.com/tarun-dev03/DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/tarun-dev03/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/tarun-dev03/DSA/tree/master/0142-linked-list-cycle-ii) |
