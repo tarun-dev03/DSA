@@ -86,6 +86,7 @@
 | [0860-lemonade-change](https://github.com/tarun-dev03/DSA/tree/master/0860-lemonade-change) |
 | [0907-sum-of-subarray-minimums](https://github.com/tarun-dev03/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/tarun-dev03/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1024-video-stitching](https://github.com/tarun-dev03/DSA/tree/master/1024-video-stitching) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/tarun-dev03/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/tarun-dev03/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/tarun-dev03/DSA/tree/master/1870-minimum-speed-to-arrive-on-time) |
@@ -214,6 +215,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/tarun-dev03/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0509-fibonacci-number](https://github.com/tarun-dev03/DSA/tree/master/0509-fibonacci-number) |
 | [0907-sum-of-subarray-minimums](https://github.com/tarun-dev03/DSA/tree/master/0907-sum-of-subarray-minimums) |
+| [1024-video-stitching](https://github.com/tarun-dev03/DSA/tree/master/1024-video-stitching) |
 ## Memoization
 |  |
 | ------- |
@@ -390,6 +392,7 @@
 | [0134-gas-station](https://github.com/tarun-dev03/DSA/tree/master/0134-gas-station) |
 | [0455-assign-cookies](https://github.com/tarun-dev03/DSA/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/tarun-dev03/DSA/tree/master/0860-lemonade-change) |
+| [1024-video-stitching](https://github.com/tarun-dev03/DSA/tree/master/1024-video-stitching) |
 ## Quicksort
 |  |
 | ------- |
