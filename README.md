@@ -66,6 +66,7 @@
 | [0037-sudoku-solver](https://github.com/tarun-dev03/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/tarun-dev03/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/tarun-dev03/DSA/tree/master/0040-combination-sum-ii) |
+| [0045-jump-game-ii](https://github.com/tarun-dev03/DSA/tree/master/0045-jump-game-ii) |
 | [0051-n-queens](https://github.com/tarun-dev03/DSA/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/tarun-dev03/DSA/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/tarun-dev03/DSA/tree/master/0078-subsets) |
@@ -211,6 +212,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/tarun-dev03/DSA/tree/master/0022-generate-parentheses) |
+| [0045-jump-game-ii](https://github.com/tarun-dev03/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/tarun-dev03/DSA/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/tarun-dev03/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0509-fibonacci-number](https://github.com/tarun-dev03/DSA/tree/master/0509-fibonacci-number) |
@@ -388,6 +390,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/tarun-dev03/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/tarun-dev03/DSA/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/tarun-dev03/DSA/tree/master/0134-gas-station) |
 | [0455-assign-cookies](https://github.com/tarun-dev03/DSA/tree/master/0455-assign-cookies) |
