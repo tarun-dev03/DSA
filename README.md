@@ -400,4 +400,8 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/tarun-dev03/DSA/tree/master/0455-assign-cookies) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/tarun-dev03/DSA/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
